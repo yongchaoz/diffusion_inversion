@@ -23,7 +23,7 @@ dependencies:
       - safetensors~=0.2.5
       - accelerate~=0.15
       - datasets~=2.7.1
-      - diffusers
+      - diffusers==0.15.0
       - clu
       - gsutil
       - medmnist
